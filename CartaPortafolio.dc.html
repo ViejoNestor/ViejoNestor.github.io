@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Carta Mi portafolio</title>
+<script>window.__resources={"https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js":"vendor/react.production.min.js","https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js":"vendor/react-dom.production.min.js"};</script>
+<script src="support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&amp;family=Newsreader:opsz,wght@6..72,400..600&amp;family=DM+Mono:wght@400;500&amp;family=Caveat:wght@500;700&amp;family=Montserrat:wght@800&amp;display=swap">
+<style>
+body{margin:0}
+button{font-family:'DM Mono',monospace;cursor:pointer}
+.mono{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.vbtn{font-family:'DM Mono',monospace;background:#B0321C;color:#EFEBE3;border:1.5px solid #1B1F24;box-shadow:4px 4px 0 #1B1F24;padding:12px 20px;min-height:44px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;transition:transform .15s,box-shadow .15s}
+.vbtn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 #1B1F24}
+.vbtn:focus-visible,.xbtn:focus-visible{outline:2px solid #EFEBE3;outline-offset:3px}
+.xbtn{background:transparent;color:#EFEBE3;border:1.5px solid #EFEBE3;padding:10px 18px;min-height:44px;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.row{display:flex;align-items:center;gap:9px;padding:6px 0;border-bottom:1.5px dashed #1B1F24}
+.row:last-child{border-bottom:0}
+.ic{width:26px;height:26px;border-radius:50%;background:#1B1F24;display:flex;align-items:center;justify-content:center;flex:none}
+</style>
+</helmet>
+<div style="width:880px;height:780px;box-sizing:border-box;background:{{bg}};color:#EFEBE3;position:relative;overflow:hidden;font-family:'Newsreader',serif">
+<div class="mono" style="position:absolute;left:40px;top:28px">{{label}}</div>
+
+<div style="position:absolute;left:260px;top:64px;width:360px;height:540px;perspective:1600px;transform:rotate(-1.5deg)">
+<div style="position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.2,.7,.2,1);transform:{{rot}}">
+
+<!-- FRENTE -->
+<div style="position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:#F7F4EE;border:1.5px solid #1B1F24;box-shadow:7px 7px 0 #1B1F24;box-sizing:border-box;padding:10px;overflow:hidden">
+<div style="position:relative;width:100%;height:100%;border:1.5px solid #1B1F24;overflow:hidden;background:#B0321C">
+<svg viewBox="0 0 320 500" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" aria-label="Ilustración de la cara de Néstor, con barba" role="img"><defs><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="4" result="n"></feTurbulence><feDisplacementMap in="SourceGraphic" in2="n" scale="3"></feDisplacementMap></filter></defs><rect width="320" height="500" fill="#1F5C55"></rect><g transform="translate(-20 60) scale(1.4)"><g filter="url(#rough)"><circle cx="130" cy="124" r="100" fill="#B0321C"></circle>
+<path d="M40 232C40 208 84 206 130 206C176 206 220 208 220 232C220 244 200 248 130 248C60 248 40 244 40 232z" fill="#1B1F24"></path>
+<g><rect x="108" y="176" width="44" height="40" fill="#C9916C"></rect>
+<rect x="82" y="64" width="96" height="116" rx="44" fill="#C9916C"></rect>
+<path d="M78 112C70 54 100 34 132 34C164 34 190 54 182 112C176 84 156 74 130 74C104 74 86 88 78 112z" fill="#1B1F24"></path>
+<path d="M80 110C78 178 100 222 130 230C160 222 182 178 180 110C172 150 160 164 130 164C100 164 88 150 80 110z" fill="#1B1F24"></path>
+<rect x="94" y="96" width="30" height="9" rx="4" fill="#1B1F24"></rect><rect x="140" y="96" width="30" height="9" rx="4" fill="#1B1F24"></rect>
+<circle cx="110" cy="116" r="6" fill="#1B1F24"></circle><circle cx="156" cy="116" r="6" fill="#1B1F24"></circle>
+<rect x="124" y="124" width="10" height="26" rx="5" fill="#A8704F"></rect>
+<rect x="116" y="172" width="30" height="7" rx="3" fill="#8A3B2A"></rect><path d="M112 168Q131 192 150 168Q131 176 112 168Z" fill="#8A3B2A" stroke="#8A3B2A" stroke-width="4" stroke-linejoin="round" opacity="0"></path></g></g></g></svg>
+<div class="mono" style="position:absolute;left:10px;top:10px;color:#EFEBE3;background:#1B1F24;padding:4px 8px;font-size:10px">Desarrollo web</div>
+<div style="position:absolute;left:0;right:0;bottom:22px;display:flex;justify-content:center"><div style="background:#F7F4EE;border:1.5px solid #1B1F24;box-shadow:4px 4px 0 #1B1F24;padding:8px 18px 10px;transform:rotate(-2.5deg);font-family:'Caveat',cursive;font-weight:700;font-size:30px;line-height:1;color:#1B1F24;text-align:center">Aquí rompí la cuarta pared.</div></div>
+</div>
+</div>
+
+<!-- REVERSO -->
+<div style="position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;transform:rotateY(180deg);background:#F7F4EE;border:1.5px solid #1B1F24;box-shadow:7px 7px 0 #1B1F24;box-sizing:border-box;padding:10px;overflow:hidden">
+<div style="position:relative;width:100%;height:100%;border:1.5px solid #1B1F24;overflow:hidden;background:#1B1F24">
+<img src="img/port_apertura.jpg" alt="Pantalla de apertura del sitio, con la frase La creatividad es desafinar a propósito y el botón Entra" style="position:absolute;left:0;top:0;width:100%;height:calc(100% - 34px);object-fit:cover;object-position:top">
+<div style="position:absolute;left:8px;top:8px;width:66px;height:66px;border-radius:50%;background:#EFEBE3;color:#1B1F24;border:1.5px solid #1B1F24;box-shadow:3px 3px 0 #1B1F24;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-6deg)">
+<div class="mono" style="font-size:9px;color:#B0321C">Rol</div>
+<div style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:11px;line-height:1;text-align:center">Vibe<br>developer</div>
+</div>
+
+<div style="position:absolute;left:8px;right:8px;bottom:46px;display:flex;flex-direction:column;gap:6px">
+<sc-for list="{{skills}}" as="s" hint-placeholder-count="3">
+<div style="display:flex;align-items:center;gap:8px;background:rgba(239,235,227,.94);color:#1B1F24;border:1.5px solid #1B1F24;box-shadow:3px 3px 0 #1B1F24;padding:{{s.pad}};border-radius:999px">
+<div class="ic" style="width:{{s.ic}}px;height:{{s.ic}}px"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#EFEBE3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{s.d}}"></path></svg></div>
+<div style="flex:1;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:{{s.fs}}px;line-height:1;letter-spacing:-.01em">{{s.t}}</div>
+<div style="display:flex;gap:1px;flex:none">
+<sc-for list="{{s.stars}}" as="x" hint-placeholder-count="3"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12 2l3 7 7 .6-5.3 4.7 1.7 7.2L12 17.8 5.6 21.5l1.7-7.2L2 9.6 9 9z" fill="#F2B84B" stroke="#1B1F24" stroke-width="1.5" stroke-linejoin="round"></path></svg></sc-for>
+</div>
+</div>
+</sc-for>
+</div>
+<div style="position:absolute;left:0;right:0;bottom:0;height:34px;background:#1B1F24;color:#EFEBE3;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 12px;border-top:1.5px solid #EFEBE3"><span class="mono" style="font-size: 10px; opacity: 0.75">Formato</span><span style="font-family: &quot;Bricolage Grotesque&quot;, sans-serif; font-weight: 600; font-size: 13px">Desarrollo web</span></div>
+</div>
+</div>
+
+</div>
+</div>
+
+<div style="position:absolute;left:0;right:0;top:640px;display:flex;justify-content:center;gap:16px">
+<sc-if value="{{showFront}}" hint-placeholder-val="{{ true }}">
+<button class="vbtn" onClick="{{flip}}">voltear</button>
+</sc-if>
+<sc-if value="{{showBack}}" hint-placeholder-val="{{ false }}">
+<button class="xbtn" onClick="{{unflip}}">← volver</button>
+<a class="vbtn" href="{{casoHref}}" style="display:inline-flex;align-items:center;text-decoration:none">Ver caso</a>
+</sc-if>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"compact":{"editor":null},"$preview":{"width":880,"height":780}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { flipped: false }; }
+  renderVals() {
+    const f = this.state.flipped;
+    return {
+      casoHref: (typeof document !== 'undefined' && document.querySelector('.P.mv')) ? 'caso-portafolio-movil.html' : 'caso-portafolio.html',
+      bg: this.props.compact ? 'transparent' : '#1F5C55',
+      label: this.props.compact ? '' : 'Carta de prueba · Mi portafolio',
+      rot: f ? 'rotateY(180deg)' : 'rotateY(0deg)',
+      showFront: !f, showBack: f,
+      flip: () => this.setState({ flipped: true }),
+      unflip: () => this.setState({ flipped: false }),
+      skills: [
+        { t: 'Dirección creativa', pad: '7px 12px 7px 7px', ic: 28, fs: 20, stars: [1,2,3], d: 'M12 3l2 7 7 2-7 2-2 7-2-7-7-2 7-2z' },
+        { t: 'UX/UI', pad: '5px 12px 5px 6px', ic: 22, fs: 14, stars: [1,2], d: 'M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16' },
+        { t: 'Dirección de arte', pad: '5px 12px 5px 6px', ic: 22, fs: 14, stars: [1,2], d: 'M3 4h18v16H3zM3 16l5-5 4 4 3-3 6 6' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

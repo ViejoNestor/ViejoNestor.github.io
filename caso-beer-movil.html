@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Néstor F. Pulido, caso</title>
+<script>if(innerWidth>=900&&!/[?&]m=1/.test(location.search))location.replace('caso-beer.html'+location.search+location.hash);</script>
+<link rel="icon" type="image/png" href="img/favicon.png">
+<script src="https://cdn.botpress.cloud/webchat/v5.0/inject.js"></script>
+<script src="https://files.bpcontent.cloud/2026/11/21/19/20261121194911-W52VK355.js" defer></script>
+<script src="contador.js"></script>
+<script src="medios.js" defer></script>
+<script>window.__resources={"https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js":"vendor/react.production.min.js","https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js":"vendor/react-dom.production.min.js"};</script>
+<script src="support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&amp;family=Newsreader:opsz,wght@6..72,400..600&amp;family=DM+Mono:wght@400;500&amp;family=Caveat:wght@500;700&amp;display=swap">
+<style>
+html,body{overscroll-behavior-x:none;overflow-x:hidden}
+body{margin:0;background:#EFEBE3}
+button,a{font-family:'DM Mono',monospace;cursor:pointer;text-decoration:none}
+.mono{font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;gap:10px;background:#B0321C;color:#EFEBE3;border:1.5px solid #1B1F24;box-shadow:5px 5px 0 #1B1F24;padding:14px 24px;min-height:48px;font-size:14px;letter-spacing:.06em;text-transform:uppercase;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(3px,3px);box-shadow:2px 2px 0 #1B1F24}
+.btn.ghost{background:transparent;color:#1B1F24;box-shadow:none;padding:10px 0;border:0}
+.btn:focus-visible{outline:2px solid #1B1F24;outline-offset:4px}
+.blk{position:relative;background:#F7F4EE;border:1.5px solid #1B1F24;box-shadow:7px 7px 0 #1B1F24;padding:30px 32px 34px;box-sizing:border-box}
+.blk p{margin:12px 0 0;font-family:'Newsreader',serif;font-size:21px;line-height:1.45;color:#1B1F24}
+.blk h3{margin:0;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:40px;line-height:1;letter-spacing:-.02em;color:#1B1F24}
+.num{position:absolute;top:-18px;left:22px;background:#B0321C;color:#EFEBE3;border:1.5px solid #1B1F24;padding:5px 12px;transform:rotate(-3deg)}
+.hatch{background:repeating-linear-gradient(45deg,#E2D9C6,#E2D9C6 10px,#D8CEB8 10px,#D8CEB8 20px);border:1.5px solid #1B1F24;display:flex;align-items:center;justify-content:center;text-align:center;color:#1B1F24}
+.chip{display:inline-flex;align-items:center;gap:8px;border:1.5px solid #1B1F24;background:#F7F4EE;padding:7px 14px;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:16px;box-shadow:3px 3px 0 #1B1F24}
+@keyframes rise{from{opacity:0;translate:0 26px}to{opacity:1;translate:0 0}}
+.blk{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes buzz{0%,62%,100%{rotate:0deg;scale:1}66%{rotate:-3deg;scale:1.06}70%{rotate:3deg}74%{rotate:-3deg}78%{rotate:3deg}82%{rotate:-2deg;scale:1.06}86%{rotate:0deg;scale:1}}
+.buy{animation:buzz 3.6s ease-in-out infinite}
+.buy:hover{animation:none}
+@media (prefers-reduced-motion:reduce){.blk,.buy{animation:none}}
+
+/* responsive */
+@media all{
+.cw{zoom:1!important;width:100%!important;height:auto!important;display:flex!important;flex-direction:column;gap:44px;padding:0 0 80px;box-sizing:border-box;overflow:hidden!important}
+.cw>div,.cw>a[href]:not([aria-label]){position:relative!important;left:auto!important;right:auto!important;top:auto!important;width:auto!important;margin-left:20px!important;margin-right:20px!important}
+.cw>div:first-of-type{margin-top:22px!important;gap:10px}
+.cw>div:first-of-type .mono{display:none}
+.cw h1{font-size:clamp(38px,11.5vw,54px)!important;line-height:.98!important}
+.cw>div:nth-of-type(2)>div[style*="Caveat"]{font-size:32px!important}
+.cw>div:nth-of-type(3){width:min(100%,360px)!important;align-self:center;margin-left:auto!important;margin-right:auto!important}
+.cw .blk{padding:26px 20px 28px!important}
+.cw .blk h3{font-size:30px!important}
+.cw .blk p{font-size:18px!important}
+.cw h2{font-size:36px!important}
+.cw div[style*="display:flex;gap:28px"],.cw div[style*="display:flex;gap:30px"],.cw div[style*="display:flex;gap:40px"]{flex-direction:column!important;align-items:stretch!important;gap:26px!important}
+.cw div[style*="width:250px"],.cw div[style*="width:300px"],.cw div[style*="width:600px"],.cw div[style*="width:226px"],.cw div[style*="width:210px"],.cw div[style*="width:520px"]{width:100%!important;margin-top:0!important}
+.cw img[style*="width:"]{width:100%!important;max-width:100%!important;margin-top:0!important}
+.cw div[style*="top:2090px"],.cw div[style*="top: 2090px"],.cw div[style*="top: 2150px"]{width:auto!important}
+.cw .gal{display:flex!important;flex-direction:column!important;align-items:center!important;gap:30px!important;flex-wrap:nowrap!important;justify-content:flex-start!important}
+.cw .gal>*{width:min(100%,340px)!important;max-width:100%!important;margin-top:0!important;margin-left:0!important;flex:none!important;box-sizing:border-box}
+.cw .gal img{width:100%!important}
+.cw .gal img[src$=".svg"]{width:88px!important}
+.cw .btn.buy{font-size:24px!important;padding:16px 26px 20px!important;text-align:center}
+.cw div:has(>svg[aria-label^="Embudo"]){overflow-x:auto}
+.cw svg[aria-label^="Embudo"]{min-width:760px}
+.cw .cta{align-self:stretch}
+.cw .cta-b{transform:rotate(-3deg)}
+.cw .cta-p{stroke-dasharray:1;stroke-dashoffset:0}
+@keyframes ctaIn{0%{transform:translateX(115%) rotate(4deg);opacity:0}65%{transform:translateX(-6%) rotate(-5deg);opacity:1}100%{transform:translateX(0) rotate(-3deg);opacity:1}}
+@keyframes ctaDraw{0%,40%{stroke-dashoffset:1;opacity:0}41%{opacity:1}100%{stroke-dashoffset:0;opacity:1}}
+@keyframes ctaHead{0%,85%{opacity:0}100%{opacity:1}}
+@keyframes ctaBob{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+@supports (animation-timeline:view()){
+.cw .cta-b{animation:ctaIn linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+.cw .cta-p{animation:ctaDraw linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+.cw .cta-h{animation:ctaHead linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+}
+.cw .cta-a{animation:ctaBob 1.5s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.cw .cta-b,.cw .cta-p,.cw .cta-h,.cw .cta-a{animation:none!important}}
+
+.cw>a[aria-label^="Hablar"]{right:16px!important;bottom:16px!important;margin:0!important}
+.cw>a[aria-label^="Hablar"]>span:first-child{display:none!important}
+}
+</style>
+</helmet>
+<div class="cw" style="margin:0 auto;zoom:clamp(1,calc(100vw / 1280px),2);width:1280px;height:2330px;position:relative;background:#EFEBE3;color:#1B1F24;font-family:'Newsreader',serif;overflow:hidden">
+
+<!-- barra superior -->
+<div style="position:absolute;left:64px;right:64px;top:30px;display:flex;justify-content:space-between;align-items:center">
+<a class="btn ghost" href="movil.html#tablero" onClick="{{goBack}}">← Volver al tablero</a>
+<div style="display:flex;align-items:center;gap:12px">
+<span class="mono" style="color:#5A5E63">Caso 1 · Campañas</span>
+<div title="Avatar con la skin de Copy" style="width:62px;height:62px;border-radius:50%;background:#B0321C;border:1.5px solid #1B1F24;box-shadow:3px 3px 0 #1B1F24;display:flex;align-items:center;justify-content:center;transform:rotate(5deg)">
+<svg viewBox="0 0 48 48" width="42" height="42" aria-label="Barbudito con skin de copy" role="img"><circle cx="24" cy="21" r="11" fill="#E2D9C6" stroke="#1B1F24" stroke-width="2"></circle><path d="M13 24c0 12 22 12 22 0-3 5-19 5-22 0z" fill="#1B1F24"></path><path d="M13 17c2-9 20-9 22 0-4-4-18-4-22 0z" fill="#1B1F24"></path><circle cx="20" cy="21" r="1.6" fill="#1B1F24"></circle><circle cx="28" cy="21" r="1.6" fill="#1B1F24"></circle><path d="M36 38l8-8 3 3-8 8-4 1z" fill="#F2B84B" stroke="#1B1F24" stroke-width="1.6" stroke-linejoin="round"></path></svg>
+</div>
+</div>
+</div>
+
+<!-- cabecera -->
+<div style="position:absolute;left:64px;top:118px;width:520px">
+<div class="mono" style="color:#B0321C">Beer Station · Grupo Nutresa</div>
+<h1 style="margin:14px 0 0;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:76px;line-height:.92;letter-spacing:-.025em">Mitad bar, mitad estadio, pura pasión</h1>
+<div style="margin-top:26px;font-family:'Caveat',cursive;font-weight:700;font-size:44px;line-height:1;transform:rotate(-2deg);display:inline-block;background:#F7F4EE;border:1.5px solid #1B1F24;box-shadow:4px 4px 0 #1B1F24;padding:6px 16px 10px">Me fui fuera de lugar.</div>
+<div style="margin-top:36px;display:flex;flex-direction:column;gap:14px">
+
+
+<div style="display:flex;align-items:flex-start;gap:14px">
+</div>
+</div>
+</div>
+
+<div style="position:absolute;left:640px;top:118px;width:576px;transform:rotate(2deg)">
+<div style="background:#F7F4EE;border:1.5px solid #1B1F24;box-shadow:9px 9px 0 #1B1F24;padding:12px 12px 46px">
+<img src="img/kv_beer_wide.jpg" alt="Hinchas celebrando un gol en una mesa de bar dentro de un estadio, con el texto Mitad bar, mitad estadio, pura pasión" style="display:block;width:100%;height:auto;border:1.5px solid #1B1F24">
+
+</div>
+</div>
+
+<!-- cuatro bloques -->
+<div style="position: absolute; left: 64px; top: 597px; width: 560px; transform: rotate(-.6deg)" class="blk">
+<div class="num mono">01</div>
+<h3>El reto</h3>
+<p>En el Mundial, oh sorpresa, todas las marcas descubrieron el fútbol. A Beer Station le pedían subirse a la ola y aumentar la presencia en los pubs. ¿Su principal enemigo? El sofá de la casa: cómodo, confiable y accesible.</p>
+</div>
+<div style="position: absolute; left: 656px; top: 647px; width: 560px; transform: rotate(.7deg)" class="blk">
+<div class="num mono">02</div>
+<h3>Qué vimos</h3>
+<p>Todos hablaban de fútbol, pero nadie del hincha de verdad.&nbsp; No el que aparece con la camiseta cada cuatro años, sino el que paga la temporada completa por adelantado, se tatúa a Messi, arma las jugadas en la mesa y viaja a Argentina solo para ver jugar al Cali. Su partido se juega todo el año, y en el Mundial, es solo un número más en los target de las campañas.</p>
+</div>
+<div style="position: absolute; left: 64px; top: 1017px; width: 560px; transform: rotate(.5deg)" class="blk">
+<div class="num mono">03</div>
+<h3>La idea</h3>
+<p>Le dimos al hincha de verdad un lugar para vivir el Mundial. Beer Station se volvió su segundo estadio, un lugar que respeta su pasión y lo junta con los hinchas que viven la pasión como él con el mejor sonido, transmisión sin retraso y reservas para que tuviera siempre la mejor mesa del bar.</p>
+</div>
+<div style="position: absolute; left: 656px; top: 1137px; width: 560px; transform: rotate(-.8deg); background: #B0321C" class="blk">
+<div class="num mono" style="background:#1B1F24">04</div>
+<h3 style="color:#EFEBE3">Una decisión</h3>
+<p style="color:#EFEBE3">El verdadero hincha habla desde la pasión. Y esa pasión no se entiende con argumentos, sino con lírica. Por eso propuse construir un jingle que saliera de los cánticos de la tribuna, que a través de su música hiciera vibrar el cuerpo. Así el hincha entendería que no estaba llegando a otro pub genérico con fotos de stock, sino a la tribuna donde el fútbol se siente como en casa.</p>
+</div>
+
+<!-- visuales -->
+<div style="position: absolute; left: 64px; top: 1557px; width: 1152px">
+<div style="display:flex;align-items:baseline;gap:18px"><h2 style="margin:0;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:56px;letter-spacing:-.02em;line-height:1">Visuales</h2></div>
+<div class="gal" style="margin-top:26px;display:flex;gap:28px;align-items:flex-start">
+<img src="img/afiche_tribuna.jpg" alt="Afiche de la campaña con cuatro hinchas celebrando en una mesa sobre el césped de una cancha, con el texto Mitad bar, mitad estadio, pura pasión" style="display:block;width:300px;height:auto;border:1.5px solid #1B1F24;box-shadow:6px 6px 0 #1B1F24;transform:rotate(-1.5deg)">
+<div style="width:300px;display:flex;flex-direction:column;gap:26px">
+<img src="img/afiche_picada.jpg" alt="Afiche de la campaña con una picada de alitas y papas, dos cervezas y dos cocteles bajo banderas colgadas" style="display:block;width:300px;height:auto;border:1.5px solid #1B1F24;box-shadow:6px 6px 0 #1B1F24;transform:rotate(1deg)">
+<div style="background:#1B1F24;color:#EFEBE3;border:1.5px solid #1B1F24;box-shadow:6px 6px 0 #B0321C;padding:18px 20px;transform:rotate(-1deg)">
+<div class="mono" style="color:#F2B84B">Himno · hecho con IA*</div>
+<div style="display:flex;align-items:center;gap:14px;margin-top:12px">
+<button aria-label="Escuchar el himno" style="all:unset;cursor:pointer;width:52px;height:52px;border-radius:50%;background:#B0321C;border:1.5px solid #EFEBE3;display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="#EFEBE3"></path></svg></button>
+<div style="flex:1;height:26px;display:flex;align-items:center;gap:3px"><sc-for list="{{wave}}" as="w" hint-placeholder-count="20"><span style="width:4px;border-radius:2px;background:#EFEBE3;height:{{w.h}}px"></span></sc-for></div>
+</div>
+<div style="margin-top:10px;font-size:14px;opacity:.8">*Sobre cumbia villera y cánticos de barra, bajo mi dirección.</div>
+</div>
+</div>
+<div style="position:relative;width:226px;transform:rotate(1.8deg);box-shadow:6px 6px 0 #1B1F24"><img src="img/video_frame.jpg" alt="Fotograma del video de la campaña, una mujer bebiendo cerveza con el texto Una opción para cada hincha" style="display:block;width:226px;height:auto;border:1.5px solid #1B1F24"><div style="position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:50%;background:#B0321C;border:1.5px solid #EFEBE3;display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="#EFEBE3"></path></svg></div><div class="mono" style="position:absolute;left:0;right:0;bottom:0;background:#1B1F24;color:#EFEBE3;padding:7px 10px;font-size:10px">Video · guion mío</div></div>
+<div style="width:210px;display:flex;flex-direction:column;gap:14px;padding-top:8px">
+<div style="font-family:'Caveat',cursive;font-weight:700;font-size:30px;line-height:1.05;transform:rotate(-2deg)">Afiches, himno y video de la campaña.</div>
+</div>
+</div>
+</div>
+
+<div class="cta" style="display:flex;flex-direction:column;align-items:flex-end;gap:0"><div class="cta-b" style="position:relative;font-family:'Caveat',cursive;font-weight:700;font-size:32px;line-height:1.05;text-align:right;background:#F7F4EE;border:1.5px solid #1B1F24;box-shadow:4px 4px 0 #1B1F24;padding:10px 18px 13px;color:#1B1F24">¿Quieres conocer más de este caso?<br><span style="color:#B0321C">Habla con Luciano</span></div><svg class="cta-a" aria-hidden="true" width="96" height="84" viewBox="0 0 96 84" style="margin-right:32px;margin-top:6px;overflow:visible"><path class="cta-p" d="M10 6C72 0 86 30 80 68" stroke="#1B1F24" stroke-width="3.5" fill="none" stroke-linecap="round" pathLength="1"></path><path class="cta-h" d="M67 54L80 70L93 54" stroke="#1B1F24" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+<!-- cierre -->
+<a id="luciano-chat" href="#" onClick="{{noop}}" aria-label="Hablar con Luciano sobre este caso" style="position:fixed;right:28px;bottom:26px;display:flex;align-items:center;gap:14px;color:#1B1F24">
+<span style="position:relative;font-family:'Caveat',cursive;font-weight:700;font-size:32px;line-height:1;text-align:right;transform:rotate(-3deg);display:block;background:#F7F4EE;border:1.5px solid #1B1F24;box-shadow:4px 4px 0 #1B1F24;padding:8px 16px 11px">¿Quieres conocer más de este caso?<br><span style="color:#B0321C">Habla con Luciano</span></span>
+<span style="flex:none;width:64px;height:64px;border-radius:50%;background:#1F5C55;border:1.5px solid #1B1F24;box-shadow:5px 5px 0 #1B1F24;display:flex;align-items:center;justify-content:center"><svg width="44" height="44" viewBox="76 28 108 122" aria-hidden="true"><rect x="124" y="46" width="12" height="20" fill="#1B1F24"></rect><circle cx="130" cy="42" r="9" fill="#EFEBE3" stroke="#1B1F24" stroke-width="4"></circle><rect x="84" y="66" width="92" height="76" rx="18" fill="#F7F4EE" stroke="#1B1F24" stroke-width="6"></rect><rect x="100" y="90" width="18" height="18" fill="#1B1F24"></rect><path d="M142 99h20" stroke="#1B1F24" stroke-width="6" stroke-linecap="round"></path><path d="M104 124q26 16 52-2" stroke="#1B1F24" stroke-width="5" fill="none" stroke-linecap="round"></path><circle cx="170" cy="118" r="6" fill="#B0321C"></circle></svg></span>
+</a>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":393,"height":851}}'>
+class Component extends DCLogic {
+  renderVals() {
+    if (typeof window !== 'undefined' && !window.__nw) {
+      window.__nw = 1;
+      window.addEventListener('wheel', (e) => { if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) e.preventDefault(); }, { passive: false });
+    }
+    const goBack = () => { try { sessionStorage.setItem('rt', '1'); } catch (e) {} try { localStorage.setItem('rt', String(Date.now())); } catch (e) {} };
+    const hs = [10,18,12,24,16,8,20,26,14,22,10,18,24,12,16,8,20,14,22,10,16,12];
+    return {
+      goBack,
+      noop: (e) => { if (e && e.preventDefault) e.preventDefault(); },
+      wave: hs.map((h) => ({ h })),
+      chips: [
+        { t: 'Creatividad', s: '★★★' },
+        { t: 'Dirección de arte sonoro', s: '★★' },
+        { t: 'Storytelling', s: '★★' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
