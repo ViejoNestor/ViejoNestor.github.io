@@ -61,6 +61,8 @@ button,a{font-family:'DM Mono',monospace;cursor:pointer;text-decoration:none}
 .cw .gal{display:flex!important;flex-direction:column!important;align-items:center!important;gap:30px!important;flex-wrap:nowrap!important;justify-content:flex-start!important}
 .cw .gal>*{width:min(100%,340px)!important;max-width:100%!important;margin-top:0!important;margin-left:0!important;flex:none!important;box-sizing:border-box}
 .cw .gal img{width:100%!important}
+.cw .gal button{position:relative!important;z-index:6!important}
+.cw .gal>*{isolation:isolate}
 .cw .gal img[src$=".svg"]{width:88px!important}
 .cw .btn.buy{font-size:24px!important;padding:16px 26px 20px!important;text-align:center}
 .cw div:has(>svg[aria-label^="Embudo"]){overflow-x:auto}
