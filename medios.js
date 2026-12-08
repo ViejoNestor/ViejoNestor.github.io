@@ -31,8 +31,8 @@
       card.addEventListener('click', function () {
         if (card.querySelector('video')) return;
         stopAudio();
-        var w = card.getBoundingClientRect().width;
-        card.innerHTML = '<video controls autoplay playsinline src="video/beer-station.mp4" poster="img/video_frame.jpg" style="display:block;width:' + w + 'px;height:auto;border:1.5px solid #1B1F24;background:#000"></video>';
+        var ar = (img.naturalWidth && img.naturalHeight) ? img.naturalWidth + '/' + img.naturalHeight : '9/16';
+        card.innerHTML = '<video controls autoplay playsinline src="video/beer-station.mp4" poster="img/video_frame.jpg" style="display:block;width:100%;aspect-ratio:' + ar + ';object-fit:cover;box-sizing:border-box;border:1.5px solid #1B1F24;background:#000"></video>';
         card.style.cursor = 'auto';
       });
     }
